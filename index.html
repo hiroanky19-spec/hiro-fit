@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name=theme-color content="#0c1014"><meta name="referrer" content="no-referrer">
+<meta name=apple-mobile-web-app-capable content=yes>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel=icon href="./icon.png"><link rel=apple-touch-icon href="./icon.png"><link rel=manifest href="./manifest.webmanifest">
+<title>HIRO FIT</title>
+<style>
+body{margin:0;background:#0c1014;color:white;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif}
+#entry{margin:0 auto;width:min(89%,420px);padding:max(10vh,44px) 0 30px}
+#entry img{width:76px;border-radius:21px}#entry strong{font-size:30px;letter-spacing:1px;font-weight:900;font-style:italic;display:block}#entry i{color:#7af0c3}
+#entry h1{font-size:23px;margin:30px 0 6px}#entry p{font-size:15px;margin-top:5px;color:#b9c4cc}
+#entry input[type=password],#entry button{border:1px solid #465059;background:#181f26;color:#fff;width:100%;padding:16px;font:inherit;box-sizing:border-box;border-radius:14px}
+#entry label{display:flex;gap:10px;align-items:center;margin:18px 0}#entry input[type=checkbox]{accent-color:#78efc3;width:21px;height:21px}
+#entry button{border:0;background:#78efc3;font-weight:750;color:#09281e;cursor:pointer}#entry #status{color:#ffcf65}
+#entry footer{color:#97a1ac;font-size:13px;text-align:center;margin-top:28px}
+</style></head><body>
+<div id=entry><img src="icon.png" alt=""><strong>HIRO <i>FIT</i></strong>
+<h1>本人用のロックを解除</h1>
+<p>初回は、非共有のファイルにある解除コードを貼り付けてください。</p>
+<form id=gate autocomplete=off><input type=password id=code placeholder="解除コード" aria-label="解除コード" autocomplete=off required>
+<label><input id=remember type=checkbox>この端末で次回から自動で開く</label>
+<button type=submit>ロックを解除</button>
+<p id=status role=status></p></form>
+<footer>記録と写真はこのブラウザに保存されます。<br>HIRO FIT　1.2.1</footer></div>
+<script src="vision/ort.wasm.min.js"></script><script src="gate.js"></script></body></html>

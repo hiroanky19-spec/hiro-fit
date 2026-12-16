@@ -1,0 +1,8 @@
+料理の分類　Swin / Food-101
+https://huggingface.co/onnx-community/swin-finetuned-food101-ONNX
+ONNX Community ・ Apache License 2.0 ・ model_quantized.onnx を保存用に10分割
+Apache-2.0.txt
+推論　ONNX Runtime Web 1.22.0 ・ Microsoft
+ORT.txt / ThirdPartyNotices.txt
+栄養値はアプリ独自の仮の1食量です。AIによる計測値や公的な成分値ではありません。
+エネルギーはたんぱく質・炭水化物を1gあたり4kcal、脂質を9kcalとした概算です。
